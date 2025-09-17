@@ -126,6 +126,120 @@ depend:
 	cd /home/msdude/NetDiagX/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
+# Convenience name for target.
+tests/CMakeFiles/test_echo.dir/rule:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_echo.dir/rule
+.PHONY : tests/CMakeFiles/test_echo.dir/rule
+
+# Convenience name for target.
+test_echo: tests/CMakeFiles/test_echo.dir/rule
+.PHONY : test_echo
+
+# fast build rule for target.
+test_echo/fast:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_echo.dir/build.make tests/CMakeFiles/test_echo.dir/build
+.PHONY : test_echo/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_parser.dir/rule:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_parser.dir/rule
+.PHONY : tests/CMakeFiles/test_parser.dir/rule
+
+# Convenience name for target.
+test_parser: tests/CMakeFiles/test_parser.dir/rule
+.PHONY : test_parser
+
+# fast build rule for target.
+test_parser/fast:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_parser.dir/build.make tests/CMakeFiles/test_parser.dir/build
+.PHONY : test_parser/fast
+
+# Convenience name for target.
+tests/CMakeFiles/test_matcher.dir/rule:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tests/CMakeFiles/test_matcher.dir/rule
+.PHONY : tests/CMakeFiles/test_matcher.dir/rule
+
+# Convenience name for target.
+test_matcher: tests/CMakeFiles/test_matcher.dir/rule
+.PHONY : test_matcher
+
+# fast build rule for target.
+test_matcher/fast:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matcher.dir/build.make tests/CMakeFiles/test_matcher.dir/build
+.PHONY : test_matcher/fast
+
+test_echo.o: test_echo.cpp.o
+.PHONY : test_echo.o
+
+# target to build an object file
+test_echo.cpp.o:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_echo.dir/build.make tests/CMakeFiles/test_echo.dir/test_echo.cpp.o
+.PHONY : test_echo.cpp.o
+
+test_echo.i: test_echo.cpp.i
+.PHONY : test_echo.i
+
+# target to preprocess a source file
+test_echo.cpp.i:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_echo.dir/build.make tests/CMakeFiles/test_echo.dir/test_echo.cpp.i
+.PHONY : test_echo.cpp.i
+
+test_echo.s: test_echo.cpp.s
+.PHONY : test_echo.s
+
+# target to generate assembly for a file
+test_echo.cpp.s:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_echo.dir/build.make tests/CMakeFiles/test_echo.dir/test_echo.cpp.s
+.PHONY : test_echo.cpp.s
+
+test_matcher.o: test_matcher.cpp.o
+.PHONY : test_matcher.o
+
+# target to build an object file
+test_matcher.cpp.o:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matcher.dir/build.make tests/CMakeFiles/test_matcher.dir/test_matcher.cpp.o
+.PHONY : test_matcher.cpp.o
+
+test_matcher.i: test_matcher.cpp.i
+.PHONY : test_matcher.i
+
+# target to preprocess a source file
+test_matcher.cpp.i:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matcher.dir/build.make tests/CMakeFiles/test_matcher.dir/test_matcher.cpp.i
+.PHONY : test_matcher.cpp.i
+
+test_matcher.s: test_matcher.cpp.s
+.PHONY : test_matcher.s
+
+# target to generate assembly for a file
+test_matcher.cpp.s:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matcher.dir/build.make tests/CMakeFiles/test_matcher.dir/test_matcher.cpp.s
+.PHONY : test_matcher.cpp.s
+
+test_parser.o: test_parser.cpp.o
+.PHONY : test_parser.o
+
+# target to build an object file
+test_parser.cpp.o:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_parser.dir/build.make tests/CMakeFiles/test_parser.dir/test_parser.cpp.o
+.PHONY : test_parser.cpp.o
+
+test_parser.i: test_parser.cpp.i
+.PHONY : test_parser.i
+
+# target to preprocess a source file
+test_parser.cpp.i:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_parser.dir/build.make tests/CMakeFiles/test_parser.dir/test_parser.cpp.i
+.PHONY : test_parser.cpp.i
+
+test_parser.s: test_parser.cpp.s
+.PHONY : test_parser.s
+
+# target to generate assembly for a file
+test_parser.cpp.s:
+	cd /home/msdude/NetDiagX/build && $(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_parser.dir/build.make tests/CMakeFiles/test_parser.dir/test_parser.cpp.s
+.PHONY : test_parser.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -135,6 +249,18 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... test"
+	@echo "... test_echo"
+	@echo "... test_matcher"
+	@echo "... test_parser"
+	@echo "... test_echo.o"
+	@echo "... test_echo.i"
+	@echo "... test_echo.s"
+	@echo "... test_matcher.o"
+	@echo "... test_matcher.i"
+	@echo "... test_matcher.s"
+	@echo "... test_parser.o"
+	@echo "... test_parser.i"
+	@echo "... test_parser.s"
 .PHONY : help
 
 

@@ -42,4 +42,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/netdiagx.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_echo.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_parser.dir/DependInfo.cmake"
+  "tests/CMakeFiles/test_matcher.dir/DependInfo.cmake"
   )

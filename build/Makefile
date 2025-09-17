@@ -139,6 +139,45 @@ netdiagx/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/build
 .PHONY : netdiagx/fast
 
+#=============================================================================
+# Target rules for targets named test_echo
+
+# Build rule for target.
+test_echo: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_echo
+.PHONY : test_echo
+
+# fast build rule for target.
+test_echo/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_echo.dir/build.make tests/CMakeFiles/test_echo.dir/build
+.PHONY : test_echo/fast
+
+#=============================================================================
+# Target rules for targets named test_parser
+
+# Build rule for target.
+test_parser: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_parser
+.PHONY : test_parser
+
+# fast build rule for target.
+test_parser/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_parser.dir/build.make tests/CMakeFiles/test_parser.dir/build
+.PHONY : test_parser/fast
+
+#=============================================================================
+# Target rules for targets named test_matcher
+
+# Build rule for target.
+test_matcher: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_matcher
+.PHONY : test_matcher
+
+# fast build rule for target.
+test_matcher/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matcher.dir/build.make tests/CMakeFiles/test_matcher.dir/build
+.PHONY : test_matcher/fast
+
 src/echo_server.o: src/echo_server.cpp.o
 .PHONY : src/echo_server.o
 
@@ -245,6 +284,9 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... netdiagx"
+	@echo "... test_echo"
+	@echo "... test_matcher"
+	@echo "... test_parser"
 	@echo "... src/echo_server.o"
 	@echo "... src/echo_server.i"
 	@echo "... src/echo_server.s"

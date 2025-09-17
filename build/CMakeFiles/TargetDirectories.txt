@@ -2,6 +2,9 @@
 /home/msdude/NetDiagX/build/CMakeFiles/test.dir
 /home/msdude/NetDiagX/build/CMakeFiles/edit_cache.dir
 /home/msdude/NetDiagX/build/CMakeFiles/rebuild_cache.dir
+/home/msdude/NetDiagX/build/tests/CMakeFiles/test_echo.dir
+/home/msdude/NetDiagX/build/tests/CMakeFiles/test_parser.dir
+/home/msdude/NetDiagX/build/tests/CMakeFiles/test_matcher.dir
 /home/msdude/NetDiagX/build/tests/CMakeFiles/test.dir
 /home/msdude/NetDiagX/build/tests/CMakeFiles/edit_cache.dir
 /home/msdude/NetDiagX/build/tests/CMakeFiles/rebuild_cache.dir
