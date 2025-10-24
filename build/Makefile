@@ -272,6 +272,7 @@ src/packet_analyzer.o: src/packet_analyzer.cpp.o
 # target to build an object file
 src/packet_analyzer.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/src/packet_analyzer.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/src/packet_analyzer.cpp.o
 .PHONY : src/packet_analyzer.cpp.o
 
 src/packet_analyzer.i: src/packet_analyzer.cpp.i
@@ -280,6 +281,7 @@ src/packet_analyzer.i: src/packet_analyzer.cpp.i
 # target to preprocess a source file
 src/packet_analyzer.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/src/packet_analyzer.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/src/packet_analyzer.cpp.i
 .PHONY : src/packet_analyzer.cpp.i
 
 src/packet_analyzer.s: src/packet_analyzer.cpp.s
@@ -288,6 +290,7 @@ src/packet_analyzer.s: src/packet_analyzer.cpp.s
 # target to generate assembly for a file
 src/packet_analyzer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/src/packet_analyzer.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/src/packet_analyzer.cpp.s
 .PHONY : src/packet_analyzer.cpp.s
 
 src/send_order.o: src/send_order.cpp.o
