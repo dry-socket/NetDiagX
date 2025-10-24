@@ -4,7 +4,7 @@ project(NetDiagX LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Main binary
+# === Main binary ===
 add_executable(netdiagx
     src/main.cpp
     src/echo_server.cpp
@@ -14,6 +14,13 @@ add_executable(netdiagx
 
 target_include_directories(netdiagx PRIVATE include)
 
-# Unit tests (using GoogleTest)
+# === Send Order Tool ===
+add_executable(send_order
+    src/send_order.cpp
+    src/matcher_engine.cpp   # if it needs matcher functions
+)
+target_include_directories(send_order PRIVATE include)
+
+# === Unit Tests ===
 enable_testing()
 add_subdirectory(tests)
