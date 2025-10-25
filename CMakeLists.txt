@@ -17,8 +17,10 @@ target_include_directories(netdiagx PRIVATE include)
 # === Send Order Tool ===
 add_executable(send_order
     src/send_order.cpp
-    src/matcher_engine.cpp   # if it needs matcher functions
+    src/matcher_engine.cpp
+    src/packet_analyzer.cpp   # <-- add this line
 )
+
 target_include_directories(send_order PRIVATE include)
 
 # === Unit Tests ===
