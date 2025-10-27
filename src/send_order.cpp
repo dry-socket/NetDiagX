@@ -1,38 +1,49 @@
-#include "netdiagx/protocol_header.hpp"
 #include "netdiagx/order_packet.hpp"
+#include <iostream>
+#include <chrono>
+#include <cstring>
 #include <arpa/inet.h>
 #include <unistd.h>
-#include <iostream>
-#include <cstring>
+
+static inline uint64_t now_ns() {
+    return std::chrono::duration_cast<std::chrono::nanoseconds>(
+        std::chrono::high_resolution_clock::now().time_since_epoch()
+    ).count();
+}
 
 int main() {
     int sock = socket(AF_INET, SOCK_STREAM, 0);
     sockaddr_in addr{};
     addr.sin_family = AF_INET;
-    addr.sin_port   = htons(9100);
+    addr.sin_port = htons(9100);
     inet_pton(AF_INET, "127.0.0.1", &addr.sin_addr);
 
-    if (connect(sock, (sockaddr*)&addr, sizeof(addr)) < 0) {
-        perror("connect"); return 1;
-    }
+    connect(sock, (sockaddr*)&addr, sizeof(addr));
 
-    ProtocolHeader hdr{1, uint16_t(sizeof(ProtocolHeader) + sizeof(OrderPacket)), 1};
-    OrderPacket pkt{1, 'B', 10, 100.5f};
+    // ---- Send an ORDER ----
+    OrderPacket pkt{};
+    pkt.id = 1;
+    pkt.side = 'B';
+    pkt.quantity = 10;
+    pkt.price = 100.5;
+    pkt.send_ns = now_ns();
+    pkt.recv_ns = 0;
 
-    uint8_t buffer[sizeof(hdr) + sizeof(pkt)];
-    std::memcpy(buffer, &hdr, sizeof(hdr));
-    std::memcpy(buffer + sizeof(hdr), &pkt, sizeof(pkt));
+    send(sock, &pkt, sizeof(pkt), 0);
+    std::cout << "[Client] Sent ORDER id=" << pkt.id 
+              << " qty=" << pkt.quantity 
+              << " price=" << pkt.price << std::endl;
 
-    send(sock, buffer, sizeof(buffer), 0);
-    std::cout << "[Client] Sent ORDER id=1 qty=10 price=100.5\n";
+    // ---- Send a CANCEL ---- (optional)
+    pkt.side = 'S';
+    pkt.quantity = 0;
+    pkt.price = 0;
+    pkt.id = 1;
+    pkt.send_ns = now_ns();
 
-    hdr = {2, uint16_t(sizeof(ProtocolHeader) + sizeof(CancelPacket)), 2};
-    CancelPacket cancel{1};
-    std::memcpy(buffer, &hdr, sizeof(hdr));
-    std::memcpy(buffer + sizeof(hdr), &cancel, sizeof(cancel));
-
-    send(sock, buffer, sizeof(hdr) + sizeof(cancel), 0);
-    std::cout << "[Client] Sent CANCEL id=1\n";
+    send(sock, &pkt, sizeof(pkt), 0);
+    std::cout << "[Client] Sent CANCEL id=" << pkt.id << std::endl;
 
     close(sock);
+    return 0;
 }

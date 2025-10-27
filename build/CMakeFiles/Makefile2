@@ -104,12 +104,12 @@ tests/clean: tests/CMakeFiles/test_matcher.dir/clean
 CMakeFiles/netdiagx.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target netdiagx"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=1,2,3,4,5,6 "Built target netdiagx"
 .PHONY : CMakeFiles/netdiagx.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/netdiagx.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/msdude/NetDiagX/build/CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/msdude/NetDiagX/build/CMakeFiles 6
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/netdiagx.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/msdude/NetDiagX/build/CMakeFiles 0
 .PHONY : CMakeFiles/netdiagx.dir/rule
@@ -130,12 +130,12 @@ CMakeFiles/netdiagx.dir/clean:
 CMakeFiles/send_order.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=6,7,8,9 "Built target send_order"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=7,8,9,10,11 "Built target send_order"
 .PHONY : CMakeFiles/send_order.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/send_order.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/msdude/NetDiagX/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/msdude/NetDiagX/build/CMakeFiles 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/send_order.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/msdude/NetDiagX/build/CMakeFiles 0
 .PHONY : CMakeFiles/send_order.dir/rule
@@ -156,7 +156,7 @@ CMakeFiles/send_order.dir/clean:
 tests/CMakeFiles/test_echo.dir/all:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_echo.dir/build.make tests/CMakeFiles/test_echo.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_echo.dir/build.make tests/CMakeFiles/test_echo.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=10,11 "Built target test_echo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=12,13 "Built target test_echo"
 .PHONY : tests/CMakeFiles/test_echo.dir/all
 
 # Build rule for subdir invocation for target.
@@ -182,7 +182,7 @@ tests/CMakeFiles/test_echo.dir/clean:
 tests/CMakeFiles/test_parser.dir/all:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_parser.dir/build.make tests/CMakeFiles/test_parser.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_parser.dir/build.make tests/CMakeFiles/test_parser.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=14,15 "Built target test_parser"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=16,17 "Built target test_parser"
 .PHONY : tests/CMakeFiles/test_parser.dir/all
 
 # Build rule for subdir invocation for target.
@@ -208,7 +208,7 @@ tests/CMakeFiles/test_parser.dir/clean:
 tests/CMakeFiles/test_matcher.dir/all:
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matcher.dir/build.make tests/CMakeFiles/test_matcher.dir/depend
 	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/test_matcher.dir/build.make tests/CMakeFiles/test_matcher.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=12,13 "Built target test_matcher"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/msdude/NetDiagX/build/CMakeFiles --progress-num=14,15 "Built target test_matcher"
 .PHONY : tests/CMakeFiles/test_matcher.dir/all
 
 # Build rule for subdir invocation for target.

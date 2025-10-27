@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/send_order.dir/src/latency_logger.cpp.o"
+  "CMakeFiles/send_order.dir/src/latency_logger.cpp.o.d"
   "CMakeFiles/send_order.dir/src/matcher_engine.cpp.o"
   "CMakeFiles/send_order.dir/src/matcher_engine.cpp.o.d"
   "CMakeFiles/send_order.dir/src/packet_analyzer.cpp.o"

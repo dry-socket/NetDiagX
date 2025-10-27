@@ -215,6 +215,33 @@ src/echo_server.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/src/echo_server.cpp.s
 .PHONY : src/echo_server.cpp.s
 
+src/latency_logger.o: src/latency_logger.cpp.o
+.PHONY : src/latency_logger.o
+
+# target to build an object file
+src/latency_logger.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/src/latency_logger.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/src/latency_logger.cpp.o
+.PHONY : src/latency_logger.cpp.o
+
+src/latency_logger.i: src/latency_logger.cpp.i
+.PHONY : src/latency_logger.i
+
+# target to preprocess a source file
+src/latency_logger.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/src/latency_logger.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/src/latency_logger.cpp.i
+.PHONY : src/latency_logger.cpp.i
+
+src/latency_logger.s: src/latency_logger.cpp.s
+.PHONY : src/latency_logger.s
+
+# target to generate assembly for a file
+src/latency_logger.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/netdiagx.dir/build.make CMakeFiles/netdiagx.dir/src/latency_logger.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/send_order.dir/build.make CMakeFiles/send_order.dir/src/latency_logger.cpp.s
+.PHONY : src/latency_logger.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -334,6 +361,9 @@ help:
 	@echo "... src/echo_server.o"
 	@echo "... src/echo_server.i"
 	@echo "... src/echo_server.s"
+	@echo "... src/latency_logger.o"
+	@echo "... src/latency_logger.i"
+	@echo "... src/latency_logger.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

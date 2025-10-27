@@ -10,6 +10,7 @@ add_executable(netdiagx
     src/echo_server.cpp
     src/packet_analyzer.cpp
     src/matcher_engine.cpp
+    src/latency_logger.cpp
 )
 
 target_include_directories(netdiagx PRIVATE include)
@@ -19,6 +20,7 @@ add_executable(send_order
     src/send_order.cpp
     src/matcher_engine.cpp
     src/packet_analyzer.cpp   # <-- add this line
+    src/latency_logger.cpp  # <-- add this line
 )
 
 target_include_directories(send_order PRIVATE include)

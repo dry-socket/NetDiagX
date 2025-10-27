@@ -1,11 +1,20 @@
 #include "netdiagx/packet_analyzer.hpp"
+#include "netdiagx/latency_logger.hpp"
 #include <iostream>
+#include <chrono>
+
+static LatencyLogger g_logger("latency_log.csv");
 
 void analyze_packet(const OrderPacket &pkt) {
-    using namespace std::chrono;
-    double delta_t = duration_cast<duration<double, std::milli>>(pkt.recv_time - pkt.send_time).count();
+    static auto last = std::chrono::steady_clock::now();
+    auto now = std::chrono::steady_clock::now();
 
-    std::cout << "[Analyzer] Δt=" << delta_t << " ms  "
+    double dt_ms = std::chrono::duration<double, std::milli>(now - last).count();
+    last = now;
+
+    g_logger.log(dt_ms);
+
+    std::cout << "[Analyzer] Δt=" << dt_ms << " ms  "
               << "ID=" << pkt.id << " "
               << (pkt.side == 'B' ? "BUY " : "SELL ")
               << pkt.quantity << "@" << pkt.price << std::endl;
