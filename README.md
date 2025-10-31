@@ -1,18 +1,8 @@
 # NetDiagX 🌐
 
 Multi-mode **network diagnostic and protocol demo tool** written in C++17 for Linux.  
-Designed to showcase skills in:
 
-- 🟩 Linux application development
-- 🟩 C/C++17 (modern features)
-- 🟩 Expert socket programming (TCP/UDP/raw)
-- 🟩 Ethernet packet parsing (validated with Wireshark)
-- 🟩 TCP/IP protocol knowledge
-- 🟩 End-to-end project building & testing (unit + integration)
-
----
-
-## 🚀 Modes
+## Modes
 
 ### 1. Echo Server
 - 🟩 Tests RTT, jitter, throughput using TCP/UDP sockets.  
